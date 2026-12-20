@@ -1,0 +1,12 @@
+name: Fixture CI
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  fixture-check:
+    name: fixture-check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Synthetic check
+        run: printf '%s\n' 'Synthetic fixture check passed.'
